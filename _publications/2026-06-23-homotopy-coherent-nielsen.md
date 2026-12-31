@@ -4,5 +4,5 @@ collection: publications
 date: 2026-06-23
 authors: "with Yi Sha"
 status: "Preprint"
-arxiv: "2612.45948"
+arxiv: "2606.24482"
 ---
