@@ -1,7 +1,7 @@
 ---
 permalink: /
-title: "About me"
-excerpt: "About me"
+title: "Yujie Lin (林毓杰)"
+excerpt: "PhD student in mathematics at Tsinghua University, working on low-dimensional topology, gauge theory and symplectic topology."
 author_profile: true
 redirect_from: 
   - /about/
