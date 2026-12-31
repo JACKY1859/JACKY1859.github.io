@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I'm Yujie Lin, a PhD student at [Qiuzhen College](https://qzc.tsinghua.edu.cn/en/), Tsinghua University, advised by Jianfeng Lin.  
+I'm Yujie Lin, a PhD student at [Qiuzhen College](https://qzc.tsinghua.edu.cn/en/), Tsinghua University, advised by [Jianfeng Lin](https://linjian5477.github.io/).  
 [Curriculum Vitae](/files/Yujie_Lin_CV.pdf)
 
 ## Research Interests
