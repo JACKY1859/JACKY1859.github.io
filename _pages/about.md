@@ -8,10 +8,10 @@ redirect_from:
   - /about.html
 ---
 
-I'm Yujie Lin, a PhD student at Qiuzhen College, Tsinghua University, advised by Jianfeng Lin.  
+I'm Yujie Lin, a PhD student at [Qiuzhen College](https://qzc.tsinghua.edu.cn/en/), Tsinghua University, advised by Jianfeng Lin.  
 [Curriculum Vitae](/files/Yujie_Lin_CV.pdf)
 
 ## Research Interests
 
-My research interests lie in low-dimensional topology and symplectic topology, with a particular focus on smooth 4-manifolds, gauge theory, diffeomorphism and symplectomorphism groups, and symplectic dynamics.
+My research interests lie in mathematical gauge theory and its applications to topology, geometry, and dynamics. My recent work uses family Seiberg--Witten theory to study the diffeomorphism and symplectomorphism groups of 4-manifolds.
 
